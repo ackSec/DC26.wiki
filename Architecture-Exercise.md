@@ -6,3 +6,5 @@ After you clicked the "Workstation" connection in Guacamole, you'll be presented
 
 ![Jumpbox Dashboard](https://s3.amazonaws.com/public-dc26/workstation.jpeg)
 
+
+
