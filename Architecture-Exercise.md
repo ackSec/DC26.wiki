@@ -4,5 +4,5 @@ In this section, we'll practice what was discussed previously and set up/tear do
 
 After you clicked the "Workstation" connection in Guacamole, you'll be presented with the following screen:
 
-![Jumpbox Dashboard](https://s3.amazonaws.com/public-dc26/jumpboxdash.jpeg)
+![Jumpbox Dashboard](https://s3.amazonaws.com/public-dc26/workstation.jpeg)
 
