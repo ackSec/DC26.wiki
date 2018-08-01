@@ -26,7 +26,7 @@ You'll be presented with a screen similar to the following:
 
 ![Guac Dash](https://s3.amazonaws.com/public-dc26/guacdash.jpeg)
 
-At no point in the formal portion of the lab will you have to access the controller, but we provided it in case you wanted to poke around. You use the same credentials for sudo as you used for your Guacamole login to access the machines. 
+At no point in the formal portion of the lab will you need to access the controller, but we provided it in case you wanted to poke around. You use the same credentials for sudo as you used for your Guacamole login to access the machines. 
 
 **Click the "Workstation" connection**
 
