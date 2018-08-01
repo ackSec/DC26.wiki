@@ -16,6 +16,18 @@ The page has links for both the jumpbox and the dashboard as shown below:
 
 ![Jumpbox Dashboard](https://s3.amazonaws.com/public-dc26/jumpboxdash.jpeg)
 
+## Click the SSH link inside the jumpbox
+Log in with the provided username and the first of your two passwords at the prompt as shown below:
+
+![Guac Login](https://s3.amazonaws.com/public-dc26/guaclogin.jpeg)
+
+You'll be presented with a screen similar to the following:
+
+![Guac Dash](https://s3.amazonaws.com/public-dc26/guacdash.jpeg)
+
+At no point in the formal portion of the lab will you have to access the controller, but we provided it in case you wanted to poke around. You use the same credentials for sudo as you used for your Guacamole login to access the machines. 
+
+
 
 
 
