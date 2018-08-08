@@ -6,13 +6,13 @@ After you clicked the "Workstation" connection in Guacamole, you'll be presented
 
 ![Jumpbox Dashboard](https://s3.amazonaws.com/public-dc26/workstation.jpeg)
 
-Section 1: Lab Setup / Network Architecture
+**Section 1: Lab Setup / Network Architecture**
 
 <INSERT Architecture Flow Image>
 
 Synopsis:  In this section, we will be actively working on the following items that were discussed earlier in the presentation: 
 
-* Setting up a SDN? 
+* Setting up a SDN 
 * ??
 * ??
 * Tearing down a SDN
