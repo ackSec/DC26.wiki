@@ -44,6 +44,6 @@ Please type “exit” to exit the workstation.  Then click on “Home” to nav
 
 •	Click on “Controller” under “All Connections”.  
 
-**D) Tear Down SDN**
+**D) Tearing Down an SDN**
 
 
