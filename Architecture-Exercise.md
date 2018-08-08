@@ -12,11 +12,11 @@ _**INSERT Architecture Flow Image**_
 
 Synopsis:  In this section, we will be actively working on the following items that were discussed earlier in the presentation: 
 
-A) Setting up a SDN 
+A) Setting up a SDN Topology 
 
-B) ??
+B) Blocking Traffic
 
-C) ??
+C) Packet Analysis
 
 D) Tearing down a SDN
 
@@ -36,8 +36,13 @@ Once the command has run completely, type the following command to verify that a
 
 _pingall_
 
+**B) Blocking Traffic**
+
+**C) Hello Packet Inspection**
 Please type “exit” to exit the workstation.  Then click on “Home” to navigate to the dashboard.  
 
 •	Click on “Controller” under “All Connections”.  
+
+**D) Tear Down SDN**
 
 
