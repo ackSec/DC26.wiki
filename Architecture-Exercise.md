@@ -37,6 +37,7 @@ Once the command has run completely, type the following command to verify that a
 _pingall_
 
 **B) Blocking Traffic**
+_curl -X DELETE -d '{"switch": "**insert switch mac address**", "name":"flow-mod-1", "cookie":"0", "table_id": 0, "priority":"32768", "idle_timeout":60, "hard_timeout": 60, "match": "ipv4_src:**insert host IP**", "match": "ipv4_dst":**insert host IP**", "match:eth_type:ipv4", "active":true"}' http://**$CONTROLLER_IP:8080**/wm/staticentrypusher/json_
 
 **C) Hello Packet Inspection**
 
