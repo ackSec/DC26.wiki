@@ -10,7 +10,7 @@ After you clicked the "Workstation" connection in Guacamole, you'll be presented
 
 _**INSERT Architecture Flow Image**_
 
-Synopsis:  In this section, we will be actively working on the following items that were discussed earlier in the presentation: 
+Synopsis:  In this section, we will be working on the following items (as a class) that were discussed earlier in the presentation: 
 
 A) Setting up a SDN Topology 
 
