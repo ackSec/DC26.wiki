@@ -39,6 +39,7 @@ _pingall_
 **B) Blocking Traffic**
 
 **C) Hello Packet Inspection**
+
 Please type “exit” to exit the workstation.  Then click on “Home” to navigate to the dashboard.  
 
 •	Click on “Controller” under “All Connections”.  
