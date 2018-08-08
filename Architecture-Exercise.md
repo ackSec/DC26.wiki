@@ -6,5 +6,32 @@ After you clicked the "Workstation" connection in Guacamole, you'll be presented
 
 ![Jumpbox Dashboard](https://s3.amazonaws.com/public-dc26/workstation.jpeg)
 
+**Section 1: Lab Setup / Network Architecture **
+<INSERT Architecture Flow Image>
+
+Synopsis:  In this section, we will be actively working on the following items that were discussed earlier in the presentation: 
+•	Setting up a SDN? 
+•	??
+•	??
+•	Tearing down a SDN
+
+Setting Up a SDN
+Throughout this exercise, your “Workstation” will be used to build and SDN and interaction with the “Controller”.  You will not be able to directly interact with the “Controller”.  
+
+•	Navigate to the “Workstation” connection in Guacamole.  You will be presented with the following screen:
+ 
+![Jumpbox Dashboard](https://s3.amazonaws.com/public-dc26/workstation.jpeg)
+
+•	Run the following command to setup the SDN topology: 
+
+_sudo mn --switch ovs --controller=remote,ip=$CONTROLLER_IP,port=6653 --topo tree,dept=2,fanout=8_
+
+Once the command has run completely, type the following command to verify that all hosts (h) and switches (s), exist in the environment: 
+
+_pingall _
+
+please type “exit” to exit the workstation.  Then click on “Home” to navigate to the dashboard.  
+
+•	Click on “Controller” under “All Connections”.  
 
 
