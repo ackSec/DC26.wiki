@@ -59,7 +59,7 @@ Go to your SSH (jumpbox) and click on the "Workstation" under "Recent Connection
 
 Enter the following commands: 
 
-_exit()_
+_exit_
 * This will tear down the SDN infrastructure. Once the command is completely run, type the following command: 
 
 _sudo mn -c_
