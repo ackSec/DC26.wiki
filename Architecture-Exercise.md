@@ -45,6 +45,10 @@ It is time for you to get creative!  You will be running the command below to bl
 
 _curl -X DELETE -d '{"switch": "**insert switch mac address**", "name":"flow-mod-1", "cookie":"0", "table_id": 0, "priority":"32768", "idle_timeout":60, "hard_timeout": 60, "match": "ipv4_src:**insert source host IP**", "match": "ipv4_dst":**insert destination host IP**", "match:eth_type:ipv4", "active":true"}' http://**$CONTROLLER_IP:8080**/wm/staticentrypusher/json_
 
+Once the command has run completely, type the following command to verify that the links between the source and destination hosts no longer exist: 
+
+_pingall_
+
 **C) Hello Packet Inspection**
 
 Please type “exit” to exit the workstation.  Then click on “Home” to navigate to the dashboard.  
