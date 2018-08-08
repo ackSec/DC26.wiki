@@ -30,11 +30,11 @@ Throughout this exercise, your “Workstation” will be used to build the SDN a
 
 •	Run the following command to setup the SDN topology: 
 
-_sudo mn --switch ovs --controller=remote,ip=$CONTROLLER_IP,port=6653 --topo tree,dept=2,fanout=8_
+`sudo mn --switch ovs --controller=remote,ip=$CONTROLLER_IP,port=6653 --topo tree,dept=2,fanout=8`
 
 Once the command has run completely, type the following command to verify that all hosts (h) and switches (s), exist in the environment: 
 
-_pingall_
+`pingall`
 
 **B) Blocking Traffic**
 
@@ -43,11 +43,11 @@ It is time for you to get creative!  You will be running the command below to bl
 * Replace "insert source host IP" with the host of your choice (e.g., 10.0.0.3)
 * Replace "insert destination host IP" with the host of your choice (e.g., 10.0.0.4)
 
-_curl -X DELETE -d '{"switch": "**insert switch mac address**", "name":"flow-mod-1", "cookie":"0", "table_id": 0, "priority":"32768", "idle_timeout": 60, "hard_timeout": 60, "match": "ipv4_src:**insert source host IP**", "match": "ipv4_dst:**insert destination host IP**", "match:eth_type:ipv4", "active":"true"}' http://**$CONTROLLER_IP:8080**/wm/staticentrypusher/json_
+`curl -X DELETE -d '{"switch": "**insert switch mac address**", "name":"flow-mod-1", "cookie":"0", "table_id": 0, "priority":"32768", "idle_timeout": 60, "hard_timeout": 60, "match": "ipv4_src:**insert source host IP**", "match": "ipv4_dst:**insert destination host IP**", "match:eth_type:ipv4", "active":"true"}' http://**$CONTROLLER_IP:8080**/wm/staticentrypusher/json`
 
 Once the command has run completely, type the following command to verify that the links between the source and destination hosts no longer exist: 
 
-_pingall_
+`pingall`
 
 **C) Hello Packet Inspection**
 
@@ -63,8 +63,8 @@ Go to your SSH (jumpbox) and click on the "Workstation" under "Recent Connection
 
 Enter the following commands: 
 
-_exit_
+`exit`
 * This will tear down the SDN infrastructure. Once the command is completely run, type the following command: 
 
-_sudo mn -c_
+`sudo mn -c`
 * This command is used as a catchall to ensure that everything gets torn down in the environment.  It is used for good measure.  
