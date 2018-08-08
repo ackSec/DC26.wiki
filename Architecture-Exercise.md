@@ -37,6 +37,7 @@ Once the command has run completely, type the following command to verify that a
 _pingall_
 
 **B) Blocking Traffic**
+
 It is time for you to get creative!  You will be running the command below to block traffic flow between two (2) hosts in your environment.  As you are typing in the command below, please make sure to edit the following sections for your environment: 
 * Replace "insert switch mac address" with the switch mac address of your choice (e.g., "00:00:00:00:00:00:00:01")
 * Replace "insert source host IP" with the host of your choice (e.g., 10.0.0.3)
