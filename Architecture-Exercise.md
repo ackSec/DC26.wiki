@@ -8,7 +8,7 @@ After you clicked the "Workstation" connection in Guacamole, you'll be presented
 
 **Section 1: Lab Setup / Network Architecture**
 
-<INSERT Architecture Flow Image>
+_**INSERT Architecture Flow Image**_
 
 Synopsis:  In this section, we will be actively working on the following items that were discussed earlier in the presentation: 
 
