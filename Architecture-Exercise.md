@@ -52,4 +52,10 @@ Please type “exit” to exit the workstation.  Then click on “Home” to nav
 
 **D) Tearing Down an SDN**
 
+Tearing down an SDN does not require too much work!  Just enter the following commands: 
 
+_exit()_
+* This will tear down the SDN infrastructure. Once the command is completely run, type the following command: 
+
+_sudo mn -c_
+* This command is used as a catchall to ensure that everything gets torn down in the environment.  It is used for good measure.  
