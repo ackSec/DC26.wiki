@@ -51,7 +51,9 @@ Once the command has run completely, type the following command to verify that t
 
 After going through the output of "pingall", you need to type the following command to clear the block flows that were just implemented: 
 
-`curl -X GET -d '{"switch": "all"} http://$CONTROLLER_IP:8080/wm/staticentrypusher/json`
+`curl -X GET -d '{"switch": "all"} http://$CONTROLLER_IP:8080/wm/staticentrypusher/clear/**switch mac address**/json`
+
+* Make sure to replace "switch mac address" above with the mac address of the switch you implemented a block flow for.  
 
 **C) Hello Packet Inspection**
 
