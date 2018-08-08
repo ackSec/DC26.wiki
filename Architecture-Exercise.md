@@ -12,10 +12,10 @@ After you clicked the "Workstation" connection in Guacamole, you'll be presented
 
 Synopsis:  In this section, we will be actively working on the following items that were discussed earlier in the presentation: 
 
-1a) Setting up a SDN 
-2b) ??
-3c) ??
-4d) Tearing down a SDN
+A) Setting up a SDN 
+B) ??
+C) ??
+D) Tearing down a SDN
 
 Setting Up a SDN
 Throughout this exercise, your “Workstation” will be used to build the SDN and interact with the “Controller”.  You will not be able to directly interact with the “Controller”.  
