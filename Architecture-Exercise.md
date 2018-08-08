@@ -13,14 +13,18 @@ After you clicked the "Workstation" connection in Guacamole, you'll be presented
 Synopsis:  In this section, we will be actively working on the following items that were discussed earlier in the presentation: 
 
 A) Setting up a SDN 
+
 B) ??
+
 C) ??
+
 D) Tearing down a SDN
 
-Setting Up a SDN
+**A) Setting Up a SDN**
+
 Throughout this exercise, your “Workstation” will be used to build the SDN and interact with the “Controller”.  You will not be able to directly interact with the “Controller”.  
 
-•	Navigate to the “Workstation” connection in Guacamole.  You will be presented with the following screen:
+•	Click on the “Workstation” under “All Connections”.  You will be presented with the following screen:
  
 ![Jumpbox Dashboard](https://s3.amazonaws.com/public-dc26/workstation.jpeg)
 
@@ -32,7 +36,7 @@ Once the command has run completely, type the following command to verify that a
 
 _pingall_
 
-please type “exit” to exit the workstation.  Then click on “Home” to navigate to the dashboard.  
+Please type “exit” to exit the workstation.  Then click on “Home” to navigate to the dashboard.  
 
 •	Click on “Controller” under “All Connections”.  
 
