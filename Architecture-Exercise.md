@@ -49,6 +49,10 @@ Once the command has run completely, type the following command to verify that t
 
 `pingall`
 
+After going through the output of "pingall", you need to type the following command to clear the block flows that were just implemented: 
+
+`curl -X GET -d '{"switch": "all"} http://$CONTROLLER_IP:8080/wm/staticentrypusher/json`
+
 **C) Hello Packet Inspection**
 
 Please type “exit” to exit the workstation.  Then click on “Home” to navigate to the dashboard.  
