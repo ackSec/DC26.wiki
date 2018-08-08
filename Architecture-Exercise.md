@@ -37,10 +37,10 @@ Once the command has run completely, type the following command to verify that a
 _pingall_
 
 **B) Blocking Traffic**
-* It is time for you to get creative!  You will be running the command below to block traffic flow between two (2) hosts in your environment.  As you are typing in the command below, please make sure to edit the following sections for your environment: 
-* * Replace "insert switch mac address" with the switch mac address of your choice (e.g., "00:00:00:00:00:00:00:01")
-* * Replace "insert source host IP" with the host of your choice (e.g., 10.0.0.3)
-* * Replace "insert destination host IP" with the host of your choice (e.g., 10.0.0.4)
+It is time for you to get creative!  You will be running the command below to block traffic flow between two (2) hosts in your environment.  As you are typing in the command below, please make sure to edit the following sections for your environment: 
+* Replace "insert switch mac address" with the switch mac address of your choice (e.g., "00:00:00:00:00:00:00:01")
+* Replace "insert source host IP" with the host of your choice (e.g., 10.0.0.3)
+* Replace "insert destination host IP" with the host of your choice (e.g., 10.0.0.4)
 
 _curl -X DELETE -d '{"switch": "**insert switch mac address**", "name":"flow-mod-1", "cookie":"0", "table_id": 0, "priority":"32768", "idle_timeout":60, "hard_timeout": 60, "match": "ipv4_src:**insert source host IP**", "match": "ipv4_dst":**insert destination host IP**", "match:eth_type:ipv4", "active":true"}' http://**$CONTROLLER_IP:8080**/wm/staticentrypusher/json_
 
