@@ -58,12 +58,10 @@ Please keep all tabs (in your browser) open from the previous exercise.  Go back
 
 It is time for you to get creative!  You will be running the command below (in the new workstation tab) to block traffic flow between two (2) hosts in your environment.  As you are typing in the command below, please make sure to edit the following sections: 
 * Replace "insert switch mac address" with the switch mac address of your choice (e.g., "00:00:00:00:00:00:00:01")
-* Replace "insert source host IP" with the host of your choice (e.g., 10.0.0.3)
+* Replace "insert source host IP" with the host of your choice (e.g., 10.0.0.2)
 * Replace "insert destination host IP" with the host of your choice (e.g., 10.0.0.4)
 
-`curl -X POST -d \ '{"switch": "**insert switch mac address**", \ "name":"flow-mod-1", \ "cookie":"0", \ "table_id": 0, \ "priority":"32768", \ "idle_timeout": 0, \ "hard_timeout": 0, \ "match": "ipv4_src:**insert source host IP**", \ "match": "ipv4_dst:**insert destination host IP**", \ "match:eth_type:ipv4", \ "active":"true"}' \ http://**$CONTROLLER_IP:8080**/wm/staticentrypusher/json`
-
-`curl -X POST -d \ '{"switch": "00:00:00:00:00:00:00:02", \ "name":"flow-mod-1", \ "cookie":"0", \ "table_id": 0, \ "priority":"32768", \ "idle_timeout": 0, \ "hard_timeout": 0, \ "match": "ipv4_src:10.0.0.2", \ "match": "ipv4_dst:10.0.0.4", \ "match:eth_type:ipv4", \ "active":"true"}' \ http://**$CONTROLLER_IP:8080**/wm/staticentrypusher/json`
+curl -X POST -d '{"switch":"insert switch mac address", "name":"flow-mod-1", "cookie":"0", "table_id": 0, "priority":"32768", "idle_timeout": 60, "hard_timeout": 60, "match": "eth_type:ipv4", "match": "ipv4_src:insert source host IP", "match": "ipv4_dst:insert destination host IP", "active":"true", "actions":""}' http://$CONTROLLER_IP:8080/wm/staticentrypusher/json
 
 Once the command has run completely, type the following command to verify that the links between the source and destination hosts no longer exist: 
 
