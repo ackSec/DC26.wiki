@@ -30,11 +30,25 @@ Throughout this exercise, your “Workstation” will be used to build the SDN a
 
 •	Run the following command to setup the SDN topology: 
 
-`sudo mn --switch ovs --controller=remote,ip=$CONTROLLER_IP,port=6653 --topo tree,dept=2,fanout=8`
+`sudo mn --switch ovs --controller=remote,ip=$CONTROLLER_IP,port=6653 --topo tree,depth=2,fanout=8`
+
+**Insert Run_Topology_Command.JPG**
 
 Once the command has run completely, type the following command to verify that all hosts (h) and switches (s), exist in the environment: 
 
 `pingall`
+
+**Pingall_Command.JPG**
+
+**Note: Do not exit out of the workstation.  Please keep that tab open.  
+
+Next, go back to the Workshop main page (see screenshot below) and click on the "Floodlight SDN Dashboard".  You will be promoted for you user credentials.  
+
+**Insert Welcome_Dashboard_Page.JPG**
+
+Once you are in the Floodlight SDN Dashboard, click on "Topology", which is located in the left pane.  Once you click on it, you will see the following topology that was created using the command you entered in the step above.  
+
+**Insert Architecture_Topology.JPG**
 
 **B) Blocking Traffic**
 
