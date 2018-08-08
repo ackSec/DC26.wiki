@@ -52,7 +52,11 @@ Please type “exit” to exit the workstation.  Then click on “Home” to nav
 
 **D) Tearing Down an SDN**
 
-Tearing down an SDN does not require too much work!  Just enter the following commands: 
+Tearing down an SDN does not require too much work! 
+
+Go to your SSH (jumpbox) and click on the "Workstation" under "Recent Connections".  
+
+Enter the following commands: 
 
 _exit()_
 * This will tear down the SDN infrastructure. Once the command is completely run, type the following command: 
