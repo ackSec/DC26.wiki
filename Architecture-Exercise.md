@@ -46,7 +46,7 @@ Next, go back to the Workshop main page (see screenshot below) and click on the 
 
 **Insert Welcome_Dashboard_Page.JPG**
 
-Once you are in the Floodlight SDN Dashboard, click on "Topology", which is located in the left pane.  Once you click on it, you will see the following topology that was created using the command you entered in the step above.  You know have a Software Defined Network! 
+Once you are in the Floodlight SDN Dashboard, click on "Topology", which is located in the left pane.  Once you click on it, you will see the following topology that was created using the command you entered in the step above.  You now have a Software Defined Network! 
 
 **Insert Architecture_Topology.JPG**
 
