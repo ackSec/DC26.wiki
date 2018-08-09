@@ -71,9 +71,19 @@ It is time for you to get creative!  You will be running the command below (in t
 
 `curl -X POST -d '{"switch":"00:00:00:00:00:00:00:02", "name":"flow-mod-1", "cookie":"0", "priority":"32768", "eth_type":"0x0800", "ipv4_src":"10.0.0.2", "ipv4_dst":"10.0.0.15", "active":"true", "actions":""}' http://$CONTROLLER_IP:8080/wm/staticentrypusher/json`
 
-Once the command has run completely, navigate to the workstation terminal that is running mininet / containnernet and type the following command to verify that the links between the source and destination hosts no longer exist: 
+Your terminal should look like the following: 
+
+**Insert - Push_Block_Flow.JPG**
+
+Once the command has run completely, navigate to the Floodlight SDN dashboard and click on "Switch" in the left pane.  Then click on the switch that you referenced in the command above.  You should see "SEND_FLOW_REM" in the "Flow Table" flags.  This confirms that your block flow was pushed to the controller.  
+
+**Insert - Block_Flow_Pushed_Controller.JPG**
+
+Additionally, navigate to the workstation terminal that is running mininet / containnernet and type the command below to verify that the links between the source and destination hosts no longer exist.  Once you type in the command, you will notice an "X" where the "ipv4_src" tries communicating with the "ipv4_dst" that you include in the command above.  
 
 `pingall`
+
+**Insert - PingAll_Confirm_Block_Flow.JPG**
 
 After going through the output of "pingall", you need to type the following command to clear the block flows that were just implemented: 
 
