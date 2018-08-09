@@ -66,5 +66,7 @@ To test that the installation worked, as well as to see some of the other capabi
 
 This is a toolkit for crafting packets to perform fuzzing on the controller to finger print flows, or force unexpected behavior. 
 
+![of-gen](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam8.jpeg)
+
 Next - we're just going to have a very brief look at the core code that can assist in spoofing an openflow switch. This can be used to gather info on flows, to "lie" to the controller, or to add rogue devices on the network. Enter the following command:
 
