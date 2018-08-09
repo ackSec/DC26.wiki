@@ -1,4 +1,4 @@
-Lab #2 - Red Team Exercises
+**Lab #2 - Red Team Exercises**
 
 **Insert - Red_Team_Flow.jpg**
 
