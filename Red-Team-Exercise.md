@@ -11,7 +11,7 @@ It should look something like this:
 
 Now open a new tab and copy/paste the url from the workstation tab into it. This will open a new terminal window as such:
 
-![new tab](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam2.jpeg)
+![new tab](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam6.jpeg)
 
 Now check that our attacker Docker images were started by typing the command
 
