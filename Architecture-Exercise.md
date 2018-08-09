@@ -49,11 +49,14 @@ Next, go back to the Workshop main page (see screenshot below) and click on the 
 Once you are in the Floodlight SDN Dashboard, click on "Topology", which is located in the left pane.  Once you click on it, you will see the following topology that was created using the command you entered in the step above.  You now have a Software Defined Network! 
 
 **Insert Floodlight_Controller_Main_Page.jpg**
+
 **Insert Architecture_Topology.JPG**
 
 **B) Blocking Traffic**
 
-Please keep all tabs (in your browser) open from the previous exercise.  Go back to the "Workshop" tab and click on "SSH (Jumpbox).  Then click on "Workstation".  Once you click on workstation, a new tab with the workstation terminal will be opened and should look like the following screenshot.  Yes, you will have two separate tabs open with the workstation terminal.  One tab is from the previous exercise (has "mininet" or "containernet" running) and the other tab is for this exercise.  
+**Please keep all tabs (in your browser) open from the previous exercise. ** 
+
+Go back to the "Workshop" tab and click on "SSH (Jumpbox).  Then click on "Workstation".  Once you click on "Workstation", a new tab with the workstation terminal will be opened and should look like the following screenshot.  Yes, you will have two separate tabs open with the workstation terminal.  One tab is from the previous exercise (has "mininet" or "containernet" running) and the other tab is for this exercise.  
 
 **Insert New_Workstation_Terminal.JPG**
 
@@ -66,7 +69,7 @@ It is time for you to get creative!  You will be running the command below (in t
 
 * NOTE: If your command does not run, please copy / paste the following command in the workstation terminal that is not using "mininet" or "containernet": 
 
-`curl -X POST -d '{"switch":"00:00:00:00:00:00:00:02", "name":"flow-mod-1", "cookie":"0", "priority":"32768", "match": "ipv4_src:10.0.0.2", "match": "ipv4_dst:10.0.0.15", "active":"true", "actions":""}' http://$CONTROLLER_IP:8080/wm/staticentrypusher/json`
+`curl -X POST -d '{"switch":"00:00:00:00:00:00:00:02", "name":"flow-mod-1", "cookie":"0", "priority":"32768", "eth_type":"0x0800", "ipv4_src":"10.0.0.2", "ipv4_dst":"10.0.0.15", "active":"true", "actions":""}' http://$CONTROLLER_IP:8080/wm/staticentrypusher/json`
 
 Once the command has run completely, navigate to the workstation terminal that is running mininet / containnernet and type the following command to verify that the links between the source and destination hosts no longer exist: 
 
