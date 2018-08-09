@@ -7,6 +7,7 @@ Run the script to build the environment:
 `sudo -E python buildRedTeam.py`
 
 It should look something like this:
+
 ![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam1.jpeg)
 
 Now open a new tab and copy/paste the url from the workstation tab into it. This will open a new terminal window as such:
@@ -64,9 +65,20 @@ To test that the installation worked, as well as to see some of the other capabi
 
 `./sdnpwn.py of-gen info`
 
-This is a toolkit for crafting packets to perform fuzzing on the controller to finger print flows, or force unexpected behavior. 
+This is a toolkit for crafting packets which enables us to perform fuzzing on the controller to fingerprint flows, or force unexpected behavior. 
 
 ![of-gen](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam8.jpeg)
 
-Next - we're just going to have a very brief look at the core code that can assist in spoofing an openflow switch. This can be used to gather info on flows, to "lie" to the controller, or to add rogue devices on the network. Enter the following command:
+Next - we're just going to have a very brief look at the core code that can assist in spoofing an openflow switch. This was developed by Gregory Pickett, and more information can be found commented inside the code. This tool can be used to gather info on flows, to "lie" to the controller, or to add rogue devices on the network. Enter the following command:
+
+`python of-switch.py $CONTROLLER_IP -p 6653`
+
+This will set up a temporary switch, and with minimal modifications to the code, it can be used to host any number of rogue devices as shown below:
+
+![of-switch](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam9.jpeg)
+
+Feel free to explore the other tools in the kit. Some require tweaking, some require Openflow version changes, but it's a great framework and starting point for developing your own SDN attack tools and methods.
+
+
+
 
