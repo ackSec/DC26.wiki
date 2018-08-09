@@ -62,6 +62,9 @@ It is time for you to get creative!  You will be running the command below (in t
 * Replace "insert source host IP" with the host of your choice (e.g., 10.0.0.2)
 * Replace "insert destination host IP" with the host of your choice (e.g., 10.0.0.4)
 
+
+* NOTE: If your command does not run, please copy / paste the following command in the workstation terminal that is not using "mininet" or "containernet": 
+
 curl -X POST -d '{"switch":"00:00:00:00:00:00:00:02", "name":"flow-mod-1", "cookie":"0", "priority":"32768", "match": "ipv4_src:10.0.0.2", "match": "ipv4_dst:10.0.0.15", "active":"true", "actions":""}' http://$CONTROLLER_IP:8080/wm/staticentrypusher/json
 
 Once the command has run completely, type the following command to verify that the links between the source and destination hosts no longer exist: 
