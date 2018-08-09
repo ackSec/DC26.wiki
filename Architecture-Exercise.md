@@ -106,9 +106,7 @@ We will be reviewing the packet capture in class.
 
 **D) Tearing Down an SDN**
 
-Tearing down an SDN does not require too much work! 
-
-Go to your SSH (jumpbox) and click on the "Workstation" under "Recent Connections".  
+Navigate to the "Workstation" tab that is running mininet / containernet.   
 
 Enter the following commands: 
 
@@ -117,3 +115,7 @@ Enter the following commands:
 
 `sudo mn -c`
 * This command is used as a catchall to ensure that everything gets torn down in the environment.  It is used for good measure.  
+
+Your terminal should look like the following: 
+
+Exit_Topology.JPG
