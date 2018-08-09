@@ -74,7 +74,7 @@ Once the command has run completely, navigate to the workstation terminal that i
 
 After going through the output of "pingall", you need to type the following command to clear the block flows that were just implemented: 
 
-`curl -X GET -d http://$CONTROLLER_IP:8080/wm/staticentrypusher/clear/all/json`
+`curl http://$CONTROLLER_IP:8080/wm/staticentrypusher/clear/all/json`
 
 **C) Hello Packet Inspection**
 
