@@ -48,11 +48,14 @@ This will take a minute or two to run as it's capturing, timing and fingerprinti
 
 ![controller-detect](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam6.jpeg)
 
+There are many other attacks that can be done within this system using these frameworks. Feel free to explore them and try some things out!
 
+For the next few parts of this exercise we are going to attack the controller via the command channel. Exit out of the docker image by typing.
 
+`exit`
 
+Your command prompt should look like this:
 
+![controller-detect](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam7.jpeg)
 
-
-
-![new tab](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam6.jpeg)
+Change to the sdnpwn directory and run the setup script as shown above.
