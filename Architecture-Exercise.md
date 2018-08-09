@@ -4,13 +4,13 @@ _**INSERT Architecture Flow Image**_
 
 Synopsis:  In this section, we will be working on (as a class) the following items that were discussed earlier in the presentation: 
 
-A) Setting up a SDN Topology 
+A) Setting up a SDN Topology - We will be going through what a Software Defined Network topology looks like and walking through it's components.  
 
-B) Blocking Traffic
+B) Blocking Traffic - This exercise will show you how to block and unblock traffic between two (2) hosts on the network.  
 
-C) Packet Analysis
+C) Packet Analysis - We will be capturing and analyzing the packets between the controller and the switch.  This where where all the good stuff is >:)  
 
-D) Tearing down a SDN
+D) Tearing down a SDN - We will be learning how to properly and safely tear down a SDN.  
 
 **A) Setting Up a SDN**
 
@@ -94,7 +94,9 @@ For further verification, navigate to "Floodlight SDN Dashboard", click on "Swit
 
 **Please keep all tabs (in your browser) open from the previous exercises. **  
 
-•	Click on “Controller” under “All Connections”.  
+This portion of the lab will allow us to inspect hello packets that are being sent from the controller to a switch.  
+
+Navigate to the "Workstation" tab is is NOT using mininet / containernet.  
 
 **D) Tearing Down an SDN**
 
