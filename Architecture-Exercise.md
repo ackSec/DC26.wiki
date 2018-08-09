@@ -118,4 +118,4 @@ Enter the following commands:
 
 Your terminal should look like the following: 
 
-Exit_Topology.JPG
+**Insert Exit_Topology.JPG**
