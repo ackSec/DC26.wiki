@@ -1,6 +1,6 @@
 **Lab #1: Lab Setup / Network Architecture**
 
-_**INSERT Architecture Flow Image**_
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Architecture Flow.jpg)
 
 Synopsis:  In this section, we will be working on (as a class) the following SDN architecture topics that were discussed earlier in the presentation: 
 
