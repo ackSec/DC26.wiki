@@ -21,6 +21,38 @@ It should look something like the screenshot below. Once you identify that both 
 
 `sudo docker attach mn.attacker1`
 
+Here's the running docker images and the root command prompt when you attach to the docker image:
+
 ![running docker images](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam3.jpeg)
+
+Today we're going to be using a couple kits developed by some awesome security folks. First we'll be looking at sdnpwn. [Maintainer Site](https://sdnpwn.net/2017/08/22/what-is-sdnpwn/)
+
+Navigate to the sdnpwn.py directory and run the command:
+
+`./sdnpwn.py mods`
+
+This will show you the modules available for our use as shown below:
+
+![modules](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam4.jpeg)
+
+As an attacker we are first going to try and explore our environment. Let's see if we can figure out that we're actually inside an SDN. Run the following two commands. The first will show you information about the module, and the second will actually run it:
+
+
+![sdn-detect](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam5.jpeg)
+
+As you can see, based on the RTT of the packets, the system was able to detect that we are inside an SDN. The controller-detect module will now help us fingerprint the SDN controller. Run the following command:
+
+`./sdnpwn.py controller-detect -i attacker1-eth0 --lldp -v -d`
+
+This will take a minute or two to run as it's capturing, timing and fingerprinting LLDP messages. The output should look like this:
+
+![controller-detect](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam6.jpeg)
+
+
+
+
+
+
+
 
 ![new tab](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam6.jpeg)
