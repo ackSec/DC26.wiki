@@ -1,4 +1,4 @@
-**Section 1: Lab Setup / Network Architecture**
+**Lab #1: Lab Setup / Network Architecture**
 
 _**INSERT Architecture Flow Image**_
 
