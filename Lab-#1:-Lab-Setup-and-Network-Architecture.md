@@ -1,6 +1,6 @@
 **Lab #1: Lab Setup / Network Architecture**
 
-![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Architecture Flow.jpg)
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Architecture_Flow.jpg)
 
 Synopsis:  In this section, we will be working on (as a class) the following SDN architecture topics that were discussed earlier in the presentation: 
 
@@ -24,25 +24,25 @@ Throughout this exercise, your “Workstation” will be used to build the SDN a
 
 `sudo mn --switch ovs --controller=remote,ip=$CONTROLLER_IP,port=6653 --topo tree,depth=2,fanout=8`
 
-**Insert Run_Topology_Command.JPG**
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Run_Topology_Command.JPG)
 
 Once the command has run completely, type the following command to verify that all hosts (h) and switches (s), exist in the environment: 
 
 `pingall`
 
-**Pingall_Command.JPG**
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Pingall_Command.JPG)
 
 **Note: Do not exit out of the workstation.  Please keep that tab open.  
 
 Next, go back to the Workshop main page (see screenshot below) and click on the "Floodlight SDN Dashboard".  You will be promoted for you user credentials.  
 
-**Insert Welcome_Dashboard_Page.JPG**
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Welcome_Dashboard_Page.JPG)
 
 Once you are in the Floodlight SDN Dashboard, click on "Topology", which is located in the left pane.  Once you click on it, you will see the following topology that was created using the command you entered in the step above.  You now have a Software Defined Network! 
 
-**Insert Floodlight_Controller_Main_Page.jpg**
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Floodlight_Controller_Main_Page.jpg)
 
-**Insert Architecture_Topology.JPG**
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Architecture_Topology.JPG)
 
 **B) Blocking Traffic**
 
@@ -50,7 +50,7 @@ Once you are in the Floodlight SDN Dashboard, click on "Topology", which is loca
 
 Go back to the "Workshop" tab and click on "SSH (Jumpbox).  Then click on "Workstation".  Once you click on "Workstation", a new tab with the workstation terminal will be opened and should look like the following screenshot.  Yes, you will have two separate tabs open with the workstation terminal.  One tab is from the previous exercise (has "mininet" or "containernet" running) and the other tab is for this exercise.  
 
-**Insert New_Workstation_Terminal.JPG**
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/New_Workstation_Terminal.JPG)
 
 It is time for you to get creative!  You will be running the command below (in the new workstation tab) to block traffic flow between two (2) hosts in your environment.  Navigate to the "Workstation" tab in your browser that is not using mininet / containnernet.  As you are typing in the command below, please make sure to edit the following sections: 
 
@@ -68,27 +68,27 @@ It is time for you to get creative!  You will be running the command below (in t
 
 Your terminal should look like the following: 
 
-**Insert - Push_Block_Flow.JPG**
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Push_Block_Flow.JPG)
 
 Once the command has run completely, navigate to the Floodlight SDN dashboard and click on "Switch" in the left pane.  Then click on the switch that you referenced in the command above.  You should see "SEND_FLOW_REM" in the "Flow Table" flags.  This confirms that your block flow was pushed to the controller.  
 
-**Insert - Block_Flow_Pushed_Controller.JPG**
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Block_Flow_Pushed_Controller.JPG)
 
 Additionally, navigate to the workstation terminal that is running mininet / containnernet and type the command below to verify that the links between the source and destination hosts no longer exist.  Once you type in the command, you will notice an "X" where the "ipv4_src" tries communicating with the "ipv4_dst" that you include in the command above.  
 
 `pingall`
 
-**Insert - PingAll_Confirm_Block_Flow.JPG**
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/PingAll_Confirm_Block_Flow.JPG)
 
 After going through the output of "pingall", go to the workstation tab is NOT running mininet / containernet.  Please type the following command to clear the block flows that were just implemented: 
 
 `curl http://$CONTROLLER_IP:8080/wm/staticentrypusher/clear/all/json`
 
-**Insert - Clear_Block_Flows.JPG**
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Clear_Block_Flows.JPG)
 
 For further verification, navigate to "Floodlight SDN Dashboard", click on "Switches" in the left pane.  Then click on the switch you selected for this exercise and scroll down to the "Flow Table".  You will no longer see "SEND_FLOW_REM" as a flag.  Your flow tables should look like the following: 
 
-**Insert - Block_Flow_Removed.JPG**
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Block_Flow_Removed.JPG)
 
 **C) Hello Packet Inspection**
 
@@ -100,7 +100,7 @@ Navigate to the "Workstation" tab that does not have mininet / containernet runn
 
 Your results should look like the following: 
 
-**Insert - Hello_Packet_Capture.JPG**
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Hello_Packet_Capture.JPG)
 
 We will be reviewing the packet capture in class.  
 
@@ -118,4 +118,4 @@ Enter the following commands:
 
 Your terminal should look like the following: 
 
-**Insert Exit_Topology.JPG**
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Exit_Topology.JPG)
