@@ -92,11 +92,17 @@ For further verification, navigate to "Floodlight SDN Dashboard", click on "Swit
 
 **C) Hello Packet Inspection**
 
-**Please keep all tabs (in your browser) open from the previous exercises. **  
+**Please keep all tabs (in your browser) open from the previous exercises. **   
 
-This portion of the lab will allow us to inspect hello packets that are being sent from the controller to a switch.  
+Navigate to the "Workstation" tab that does not have mininet / containernet running.  Type in the command below.  This command will show you the "Hello" packets between the controller and a switch.  
 
-Navigate to the "Workstation" tab is is NOT using mininet / containernet.  
+`sudo tshark -i eth0 -T json -V -P -O openflow -d tcp.port==6653,openflow host $CONTROLLER_IP | grep openflow`
+
+Your results should look like the following: 
+
+**Insert - Hello_Packet_Capture.JPG**
+
+Let's analyze the packets!  
 
 **D) Tearing Down an SDN**
 
