@@ -92,7 +92,7 @@ For further verification, navigate to "Floodlight SDN Dashboard", click on "Swit
 
 **C) Hello Packet Inspection**
 
-**Please keep all tabs (in your browser) open from the previous exercises. **   
+**Please keep all tabs (in your browser) open from previous exercises. **   
 
 Navigate to the "Workstation" tab that does not have mininet / containernet running.  Type in the command below.  This command will show you the "Hello" packets between the controller and a switch.  
 
