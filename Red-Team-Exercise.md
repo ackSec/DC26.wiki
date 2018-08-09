@@ -69,9 +69,9 @@ This is a toolkit for crafting packets which enables us to perform fuzzing on th
 
 ![of-gen](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam8.jpeg)
 
-Next - we're just going to have a very brief look at the core code that can assist in spoofing an openflow switch. This was developed by Gregory Pickett, and more information can be found commented inside the code. This tool can be used to gather info on flows, to "lie" to the controller, or to add rogue devices on the network. Enter the following command:
+Next - we're just going to have a very brief look at the core code that can assist in spoofing an openflow switch.  This tool can be used to gather info on flows, to "lie" to the controller, or to add rogue devices on the network. The following command will navigate out of the sdnpwn directory and run a separate program. This was developed by Gregory Pickett, and more information can be found commented inside the code.
 
-`python of-switch.py $CONTROLLER_IP -p 6653`
+`python ~/DC26/red-team-exercises/of-switch.py $CONTROLLER_IP -p 6653`
 
 This will set up a temporary switch, and with minimal modifications to the code, it can be used to host any number of rogue devices as shown below:
 
