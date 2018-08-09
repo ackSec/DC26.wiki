@@ -48,6 +48,7 @@ Next, go back to the Workshop main page (see screenshot below) and click on the 
 
 Once you are in the Floodlight SDN Dashboard, click on "Topology", which is located in the left pane.  Once you click on it, you will see the following topology that was created using the command you entered in the step above.  You now have a Software Defined Network! 
 
+**Insert Floodlight_Controller_Main_Page.jpg**
 **Insert Architecture_Topology.JPG**
 
 **B) Blocking Traffic**
@@ -61,7 +62,7 @@ It is time for you to get creative!  You will be running the command below (in t
 * Replace "insert source host IP" with the host of your choice (e.g., 10.0.0.2)
 * Replace "insert destination host IP" with the host of your choice (e.g., 10.0.0.4)
 
-curl -X POST -d '{"switch":"insert switch mac address", "name":"flow-mod-1", "cookie":"0", "table_id": 0, "priority":"32768", "idle_timeout": 60, "hard_timeout": 60, "match": "eth_type:ipv4", "match": "ipv4_src:insert source host IP", "match": "ipv4_dst:insert destination host IP", "active":"true", "actions":""}' http://$CONTROLLER_IP:8080/wm/staticentrypusher/json
+curl -X POST -d '{"switch":"00:00:00:00:00:00:00:02", "name":"flow-mod-1", "cookie":"0", "priority":"32768", "match": "ipv4_src:10.0.0.2", "match": "ipv4_dst:10.0.0.15", "active":"true", "actions":""}' http://$CONTROLLER_IP:8080/wm/staticentrypusher/json
 
 Once the command has run completely, type the following command to verify that the links between the source and destination hosts no longer exist: 
 
