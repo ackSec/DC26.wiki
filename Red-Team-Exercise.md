@@ -56,6 +56,15 @@ For the next few parts of this exercise we are going to attack the controller vi
 
 Your command prompt should look like this:
 
-![controller-detect](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam7.jpeg)
+![setup](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam7.jpeg)
 
 Change to the sdnpwn directory and run the setup script as shown above.
+
+To test that the installation worked, as well as to see some of the other capabilities, run the below command:
+
+`./sdnpwn.py of-gen info`
+
+This is a toolkit for crafting packets to perform fuzzing on the controller to finger print flows, or force unexpected behavior. 
+
+Next - we're just going to have a very brief look at the core code that can assist in spoofing an openflow switch. This can be used to gather info on flows, to "lie" to the controller, or to add rogue devices on the network. Enter the following command:
+
