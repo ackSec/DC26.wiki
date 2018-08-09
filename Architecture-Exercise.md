@@ -89,7 +89,7 @@ For further verification, navigate to "Floodlight SDN Dashboard", click on "Swit
 
 **C) Hello Packet Inspection**
 
-Please type “exit” to exit the workstation.  Then click on “Home” to navigate to the dashboard.  
+**Please keep all tabs (in your browser) open from the previous exercises. **  
 
 •	Click on “Controller” under “All Connections”.  
 
