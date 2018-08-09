@@ -2,7 +2,7 @@
 
 _**INSERT Architecture Flow Image**_
 
-Synopsis:  In this section, we will be working on (as a class) the following items that were discussed earlier in the presentation: 
+Synopsis:  In this section, we will be working on (as a class) the following SDN architecture topics that were discussed earlier in the presentation: 
 
 A) Setting up a SDN Topology - We will be going through what a Software Defined Network topology looks like and walking through it's components.  
 
