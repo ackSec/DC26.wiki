@@ -1,3 +1,7 @@
+Lab #2 - Red Team Exercises
+
+**Insert - Red_Team_Flow.jpg**
+
 Navigate to DC26/red-team-exercises by typing
 
 `cd ~/DC26/red-team-exercises`
