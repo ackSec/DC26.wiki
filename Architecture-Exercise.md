@@ -65,7 +65,7 @@ It is time for you to get creative!  You will be running the command below (in t
 * Replace "insert source host IP" with the host of your choice (e.g., 10.0.0.2)
 * Replace "insert destination host IP" with the host of your choice (e.g., 10.0.0.4)
 
-`curl -X POST -d '{"switch":"insert switch mac address", "name":"flow-mod-1", "cookie":"0", "priority":"32768", "match": "ipv4_src:insert source host IP", "match": "ipv4_dst:insert destination host IP", "active":"true", "actions":""}' http://$CONTROLLER_IP:8080/wm/staticentrypusher/json`
+`curl -X POST -d '{"switch":"insert switch mac address", "name":"flow-mod-1", "cookie":"0", "priority":"32768", "eth_type":"0x0800", "ipv4_src":"insert source host IP", "ipv4_dst":"insert destination host IP", "active":"true", "actions":""}' http://$CONTROLLER_IP:8080/wm/staticentrypusher/json`
 
 * NOTE: If your command does not run, please copy / paste the following command in the workstation terminal that is not using "mininet" or "containernet": 
 
