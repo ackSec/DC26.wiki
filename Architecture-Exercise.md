@@ -77,9 +77,15 @@ Additionally, navigate to the workstation terminal that is running mininet / con
 
 **Insert - PingAll_Confirm_Block_Flow.JPG**
 
-After going through the output of "pingall", you need to type the following command to clear the block flows that were just implemented: 
+After going through the output of "pingall", go to the workstation tab is NOT running mininet / containernet.  Please type the following command to clear the block flows that were just implemented: 
 
 `curl http://$CONTROLLER_IP:8080/wm/staticentrypusher/clear/all/json`
+
+**Insert - Clear_Block_Flows.JPG**
+
+For further verification, navigate to "Floodlight SDN Dashboard", click on "Switches" in the left pane.  Then click on the switch you selected for this exercise and scroll down to the "Flow Table".  You will no longer see "SEND_FLOW_REM" as a flag.  Your flow tables should look like the following: 
+
+**Insert - Block_Flow_Removed.JPG**
 
 **C) Hello Packet Inspection**
 
