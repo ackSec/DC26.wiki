@@ -94,7 +94,7 @@ For further verification, navigate to "Floodlight SDN Dashboard", click on "Swit
 
 **Please keep all tabs (in your browser) open from previous exercises. **   
 
-Navigate to the "Workstation" tab that does not have mininet / containernet running.  Type in the command below.  This command will show you the "Hello" packets between the controller and a switch.  
+Navigate to the "Workstation" tab that does not have mininet / containernet running.  Type in the command below.  This command will show you the "Hello" packets between the controller and a switch.  Please make sure to let the command run for at least 30 seconds.  
 
 `sudo tshark -i eth0 -T json -V -P -O openflow -d tcp.port==6653,openflow host $CONTROLLER_IP | grep openflow`
 
@@ -102,7 +102,7 @@ Your results should look like the following:
 
 **Insert - Hello_Packet_Capture.JPG**
 
-Let's analyze the packets!  
+We will be reviewing the packet capture in class.  
 
 **D) Tearing Down an SDN**
 
