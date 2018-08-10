@@ -10,7 +10,9 @@ This lab is for your use and disposal. If you want to try something, go ahead! Y
 
 ## **Let's get started!**
 
+The following is how the lab architecture is setup: 
 
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Lab_Architecture.JPG)
 
 Navigate to https://jumpbox.rubuscloud.com which will serve as the starting point for all exercises. 
 
