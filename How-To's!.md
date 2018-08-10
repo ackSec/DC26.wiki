@@ -1,2 +1,7 @@
-How do I Copy / Paste in Terminals?
+How do I Copy / Paste in my Terminals?
 
+Windows
+
+
+
+MAC
