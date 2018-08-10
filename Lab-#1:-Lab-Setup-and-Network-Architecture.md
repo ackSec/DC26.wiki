@@ -34,7 +34,7 @@ Once the command has run completely, type the following command to verify that a
 
 **Note: Do not exit out of the workstation.  Please keep that tab open.  
 
-Next, go back to the Workshop main page (see screenshot below) and click on the "Floodlight SDN Dashboard".  You will be promoted for you user credentials.  
+Next, go back to the Workshop main page (see screenshot below) and click on the "Floodlight SDN Dashboard".  You will be promoted for your user credentials.  
 
 ![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Welcome_Dashboard_Page.JPG)
 
@@ -74,13 +74,13 @@ Once the command has run completely, navigate to the Floodlight SDN dashboard an
 
 ![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Block_Flow_Pushed_Controller.JPG)
 
-Additionally, navigate to the workstation terminal that is running mininet / containnernet and type the command below to verify that the links between the source and destination hosts no longer exist.  Once you type in the command, you will notice an "X" where the "ipv4_src" tries communicating with the "ipv4_dst" that you include in the command above.  
+Additionally, navigate to the workstation terminal that is running mininet / containnernet and type the command below to verify that the links between the source and destination hosts no longer exist.  Once you type in the command, you will notice an "**X**" where the "ipv4_src" tries communicating with the "ipv4_dst" that you include in the command above.  
 
 `pingall`
 
 ![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/PingAll_Confirm_Block_Flow.JPG)
 
-After going through the output of "pingall", go to the workstation tab is NOT running mininet / containernet.  Please type the following command to clear the block flows that were just implemented: 
+After going through the output of "pingall", go to the workstation tab that is NOT running mininet / containernet.  Please type the following command to clear the block flows that were just implemented: 
 
 `curl http://$CONTROLLER_IP:8080/wm/staticentrypusher/clear/all/json`
 
@@ -116,7 +116,7 @@ Enter the following commands:
 `sudo mn -c`
 * This command is used as a catchall to ensure that everything gets torn down in the environment.  It is used for good measure.  
 
-Your terminal should look like the following: 
+Your terminal should look like the following:
 
 ![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Exit_Topology.JPG)
 
