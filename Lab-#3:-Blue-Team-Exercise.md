@@ -10,8 +10,51 @@ Run the below command to build the topology for this lab.
 
 This will provide output similar to the below:
 
-
-We just deployed three switches in a loop topology with three docker hosts connected. An attacker, a victim, and a "honeyhost". As you can see flows were already pushed to the switches which represent the normal flows in a network
-
 ![lab setup](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam1.jpeg)
+
+We just deployed three switches in a loop topology with three docker hosts connected. An attacker, a victim, and a "honeyhost". As you can see flows were already pushed to the switches which represent the normal flows in a network.
+
+Run a pingall command to show that the attacker and victim machines can communicate.
+
+`pingall`
+
+You'll see the below in your terminal:
+
+![pingall](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam2.jpeg)
+
+In the controller things will be a bit interesting. Due to spanning tree, the switches may appear to not be connected in the looping fashion, as one of the links is being blocked to prevent broadcast storms. With the free SDN controllers we don't always get all the fancy features! It's still worthwhile to check out the flow tables, however.
+
+Go to the switches menu as shown below, and click one of the switches to view the flows:
+
+![switch menu](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam3.jpeg)
+
+![flows](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam4.jpeg)
+As you can see there are 7 flows that do a number of different things, but they don't show up very well in the controller. Let's run the command 
+
+`dpctl dump-flows'
+
+At the "containernet>" prompt in the workstation
+
+![dump flows](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam5.jpeg)
+
+As you can see, this gives a much better view of the flows in each of the switches.
+
+Now let's set up the environment so that it is actively monitoring for an attack. We have written some custom proof of concept code that will change the network topology in response to an attack. Heads up, it's a bit buggy, and has very limited use cases, but hey, that's why it's a demo. 
+
+Our attacker today will be attempting to contact our victim, who happens to be a Snort sensor. (Attackers aren't always the smartest). Our Snort sensor will detect the contact and immediately fire an alert to our security appliance which will alter the flows in the controller to respond to the attack.
+
+Let's get the code started.
+
+Hop into the victim docker image by opening a new tab and pasting the URL from your workstation tab into it to start a new shell. Then type the following command to enter the docker image.
+
+`sudo docker attach mn.victim`
+
+You may have to hit enter once or twice, but you should be greeted by a screen that looks like this:
+
+![victim docker](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam6.jpeg)
+
+
+
+
+
 
