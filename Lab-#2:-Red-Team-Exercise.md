@@ -82,3 +82,5 @@ This will set up a temporary switch, and with minimal modifications to the code,
 ![of-switch](https://github.com/ackSec/DC26/blob/master/labs/blob/redteam9.jpeg)
 
 Feel free to explore the other tools in the kit. Some require tweaking, some require Openflow version changes, but it's a great framework and starting point for developing your own SDN attack tools and methods.
+
+[Let's move on to the next section!](https://github.com/ackSec/DC26/wiki/Lab-%233:-Blue-Team-Exercise)
