@@ -27,3 +27,5 @@ _For Windows_: Once the clipboard is closed, **right-click** into the terminal a
 _For Mac_: Once the clipboard is closed, do a two finger click into the terminal and your text should be pasted.   
 
 ![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Right_Click_Into_Terminal.JPG)
+
+[Let's move on to the next section!](https://github.com/ackSec/DC26/wiki/FQA)
