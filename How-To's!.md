@@ -4,9 +4,9 @@ _**Windows and MACs**_
 
 **COPY**
 
-_For Windows_: Copy (Ctrl+C) the code or text from the Wiki page (see below).
+_For Windows_: Highlight the code or text from the Wiki page and Copy (Ctrl+C).  See screenshot below. 
 
-_For Mac_: Copy (Command+C) the code or text from the Wiki page
+_For Mac_: Highlight the code or text from the Wiki page and Copy (Command+C) .  
 
 ![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Copy_Text_From_Wiki.JPG)
 
