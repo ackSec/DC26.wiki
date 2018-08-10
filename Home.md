@@ -36,4 +36,4 @@ At no point in the formal portion of the lab will you need to access the control
 
 **Click the "Workstation" connection**
 
-[Let's move on to the next section!](https://github.com/ackSec/DC26/wiki/Architecture-Exercise)
+[Let's move on to the next section!](https://github.com/ackSec/DC26/wiki/FAQ)
