@@ -73,7 +73,7 @@ Here's the controller IP on the other workstation tab (obviously yours will be d
 
 And here's where it goes:
 
-![controller IP](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam8.jpeg)
+![controller IP](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam7.jpeg)
 
 So at the end your script should look like this:
 
