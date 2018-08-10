@@ -1,6 +1,6 @@
 ## **How do I Copy / Paste in my Terminals?**
 
-**Windows**
+_**Windows**_
 
 Copy (Ctrl+C) the code or text from the Wiki page (see below).  
 
@@ -16,4 +16,4 @@ Once the clipboard is closed, **right-click** into the terminal and your text sh
 
 Right_Click_Into_Terminal.JPG
 
-**MAC**
+_**MAC**_
