@@ -1,5 +1,7 @@
 In this portion of the lab, we'll be looking at some of the ways an SDN can defend itself against attacks. If you remember we briefly discussed the active defense honeypot network, well in the following exercise we will get to build it and see it in action. This is a fairly complex and detailed lab, so please follow the instructions carefully.
 
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Blue_Team_Flow.jpg)
+
 Navigate to the blue-team-exercises folder with the following command:
 
 `cd ~/DC26/blue-team-exercises/blue-team-workstation`
