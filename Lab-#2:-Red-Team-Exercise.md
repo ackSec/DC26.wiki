@@ -1,6 +1,6 @@
 **Lab #2 - Red Team Exercises**
 
-**Insert - Red_Team_Flow.jpg**
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Red_Team_Flow.jpg)
 
 Navigate to DC26/red-team-exercises by typing
 
