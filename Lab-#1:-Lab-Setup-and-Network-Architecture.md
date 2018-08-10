@@ -8,7 +8,7 @@ A) Setting up a SDN Topology - We will be going through what a Software Defined 
 
 B) Blocking Traffic - This exercise will show you how to block and unblock traffic between two (2) hosts on the network.  
 
-C) Packet Analysis - We will be capturing and analyzing the packets between the controller and the switch.  This where where all the good stuff is >:)  
+C) Packet Analysis - We will be capturing and analyzing the packets between the controller and the switch.
 
 D) Tearing down a SDN - We will be learning how to properly and safely tear down a SDN.  
 
