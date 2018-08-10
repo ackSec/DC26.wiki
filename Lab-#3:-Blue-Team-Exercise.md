@@ -31,7 +31,7 @@ Go to the switches menu as shown below, and click one of the switches to view th
 ![flows](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam4.jpeg)
 As you can see there are 7 flows that do a number of different things, but they don't show up very well in the controller. Let's run the command 
 
-`dpctl dump-flows'
+`dpctl dump-flows`
 
 At the "containernet>" prompt in the workstation
 
