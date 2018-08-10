@@ -10,7 +10,7 @@ This lab is for your use and disposal. If you want to try something, go ahead! Y
 
 ## **Let's get started!**
 
-The following is how the lab architecture is setup: 
+The following is how the lab architecture is set-up: 
 
 ![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Lab_Architecture.JPG)
 
