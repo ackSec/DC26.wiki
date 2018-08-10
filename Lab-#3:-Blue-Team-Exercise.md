@@ -93,6 +93,25 @@ Right now, we have our appliance triggering on a ping or ICMP packet, so let's m
 
 `attacker ping victim` and then type `ctrl + c` to stop the continuous ping like this:
 
+![controller push](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam11.jpeg)
+
+if everything was done properly, only one ping should go through and the rest should fail as you can see above. This is because the alert was triggered, and the network topology changed to respond. If you switch back to your victim docker image, you'll see exactly what happened:
+
+![snort results](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam12.jpeg)
+
+The attack was detected, the security appliance received the alert, and cleared out flows connecting the attacker from the victim. Additionally, those flows were redirected to the honeynet host. For the more advanced folks, I recommend installing tshark on your honeynet host and watching the packets come in from the attacker. The attacker should have no idea their traffic is being redirected.
+
+Additionally if you go into the flow table for switch 3 in the controller, you'll see the reactive flows that we just pushed suddenly taking traffic:
+
+![switch traffic](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam13.jpeg)
+
+and the more detailed `dpctl dump-flows` at the "containernet>" prompt, also provides the same information:
+
+
+![switch traffic](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam14.jpeg)
+
+This is one very small, static example done by someone who doesn't code, just to demonstrate the awesome power of these tools. Whether it's overwriting packets and spoofing them back to the attacker, or standing up a fake network when an attack is detected, there are a multitude of ways the network can respond uniquely to any sort of attack that comes in.
+
 
 
 
