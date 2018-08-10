@@ -10,6 +10,8 @@ This lab is for your use and disposal. If you want to try something, go ahead! Y
 
 ## **Let's get started!**
 
+
+
 Navigate to https://jumpbox.rubuscloud.com which will serve as the starting point for all exercises. 
 
 You will have been provided a username and two passwords. The first password is for the jumpbox and the sudo password for all the systems you'll SSH into. The second is for your Floodlight SDN Controller dashboard.
