@@ -119,3 +119,5 @@ Enter the following commands:
 Your terminal should look like the following: 
 
 ![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Exit_Topology.JPG)
+
+[Let's move on to the next section!](https://github.com/ackSec/DC26/wiki/Lab-%232:-Red-Team-Exercise)
