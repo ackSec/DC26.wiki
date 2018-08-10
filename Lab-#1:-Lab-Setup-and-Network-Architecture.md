@@ -40,7 +40,7 @@ Next, go back to the Workshop main page (see screenshot below) and click on the 
 
 Once you are in the Floodlight SDN Dashboard, click on "Topology", which is located in the left pane.  Once you click on it, you will see the following topology that was created using the command you entered in the step above.  You now have a Software Defined Network! 
 
-![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Floodlight_Controller_Main_Page.jpg)
+![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Floodlight_Controller_Main_Page.JPG)
 
 ![build env](https://github.com/ackSec/DC26/blob/master/labs/blob/Architecture_Topology.JPG)
 
