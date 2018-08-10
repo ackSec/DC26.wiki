@@ -53,6 +53,52 @@ You may have to hit enter once or twice, but you should be greeted by a screen t
 
 ![victim docker](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam6.jpeg)
 
+Navigate to the blue team docker folder by typing the below command:
+
+`cd /opt/DC26/blue-team-exercises/blue-team-docker/`
+
+We're always making last minute changes so run a git pull to make sure the repo has the latest code:
+
+`git pull`
+
+Now because neither of us are coders, we had to do a very hokey workaround for a variable problem we were having, so bear with us on this step. Using your favorite editor, open the "runBlueTeamDocker.sh" file for editing:
+
+`nano runBlueTeamDocker.sh`
+
+In the spot where it says "**Add IP HERE**" replace that with your controller IP that you can obtain from your other workstation tab.
+
+Here's the controller IP on the other workstation tab (obviously yours will be different):
+
+![controller IP](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam8.jpeg)
+
+And here's where it goes:
+
+![controller IP](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam8.jpeg)
+
+So at the end your script should look like this:
+
+![controller IP](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam9.jpeg)
+
+Type `ctrl + o` then `enter` to save your work, and then `ctrl + x` to exit.
+
+We can now start up snort and our appliance to listen for attacks! Type:
+
+`./runBlueTeamDocker.sh`
+
+Snort will start up and will start listening for attacks and feeding the information to our security appliance. You know it's successful when you see the little piggy and the words `WARNING: Unix socket start listening...` at the bottom like this:
+
+![snort](https://github.com/ackSec/DC26/blob/master/labs/blob/blueteam10.jpeg)
+
+Right now, we have our appliance triggering on a ping or ICMP packet, so let's move back to the other workstation tab that has our containernet running in it. At the "containernet>" prompt let's send the evil ping that starts the process. At the prompt, type:
+
+`attacker ping victim` and then type `ctrl + c` to stop the continuous ping like this:
+
+
+
+
+
+
+
 
 
 
